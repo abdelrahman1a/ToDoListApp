@@ -1,5 +1,7 @@
 # 📝 Task Management App
 
+**Live Demo:** [https://resonant-sprinkles-a45bf3.netlify.app/](https://resonant-sprinkles-a45bf3.netlify.app/)
+
 ## 📌 Overview
 
 This project is a **Task Management (To-Do) Web Application** built as part of my **Full Stack Development learning journey**.
