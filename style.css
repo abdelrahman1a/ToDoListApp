@@ -1,0 +1,112 @@
+/* General Css */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.circular {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+}
+
+body {
+  background-color: rgb(49, 8, 99);
+}
+/* End general css */
+.container {
+  width: 800px;
+  margin: 100px auto;
+}
+.header {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  padding: 10px;
+  background-color: rgb(105, 10, 168);
+}
+
+.header p {
+  flex: 1;
+  text-align: center;
+  color: white;
+  font-size: 19px;
+  font-weight: bold;
+}
+.btn-add {
+  outline: none;
+  border: none;
+  cursor: pointer;
+  background: transparent;
+}
+.add-icon {
+  width: 25px;
+  height: 25px;
+  color: white;
+}
+/* End of header */
+
+.lists {
+  background-color: rgba(240, 248, 255, 0.669);
+  /* margin: 10px; */
+}
+
+.date-icon {
+  width: 15px;
+  margin-left: 2px;
+}
+.datewithicon {
+  display: flex;
+  align-items: center;
+}
+.list {
+  padding: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(240, 248, 255);
+}
+.list p {
+  font-weight: bold;
+}
+.list-icons {
+  list-style: none;
+  display: flex;
+  justify-content: end;
+  align-items: start;
+}
+
+.update-icon,
+.delete-icon,
+.done-icon {
+  width: 20px;
+  height: 20px;
+  color: white;
+}
+.btn-done,
+.btn-update,
+.btn-delete {
+  margin-right: 15px;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.btn-done {
+  background-color: green;
+}
+.btn-update {
+  background-color: rgb(0, 101, 135);
+}
+.btn-delete {
+  background-color: rgb(196, 4, 4);
+}
+.done-task {
+  background-color: lightgreen;
+}
